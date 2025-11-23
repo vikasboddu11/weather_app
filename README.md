@@ -12,7 +12,7 @@ It allows you to search for any city and get current weather information like te
 ## How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/weather-app.git
+   git clone https://github.com/vikasboddu11/weather-app.git
 
 ## Image Credits
 Some images used in this project are for educational purposes only.
