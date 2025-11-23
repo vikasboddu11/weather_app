@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node (if you ever add it later)
+node_modules/
+
+# Build folders (if ever used)
+dist/
+build/
